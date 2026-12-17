@@ -1,4 +1,4 @@
-<img src="./banner.png" width="100%" alt="Devesh Singh Gouni — Backend Developer">
+<img src="./ignition.gif" width="100%" alt="Two halftone hands reach for a spark beside a silhouette crowned with moving pixel flames">
 
 I'm **Devesh**, a computer science student at Graphic Era Hill University in Dehradun. I build Python APIs and data pipelines. I like problems where the hard part is deciding what the data actually means.
 
@@ -21,4 +21,4 @@ For my final-year project, I'm comparing satellite images from different dates t
 
 [Browse my repositories ↗](https://github.com/Devesh-Singh-Gouni?tab=repositories) · [Vaasio on Instagram ↗](https://www.instagram.com/vaasio.in/)
 
-<img src="./snake.svg" width="100%" alt="A marigold pixel snake winding through an aubergine grid">
+<img src="./contributions.gif" width="100%" alt="A marigold snake eats the green squares on my GitHub contribution grid, captured 17 December 2026">
